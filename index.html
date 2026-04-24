@@ -1,0 +1,47 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Profile Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>GitHub Profile Finder</h1>
+      <button id="themeToggle">🌙</button>
+      <button id="saveFavorite">⭐ Save Favorite</button>
+      <button id="compareBtn">Compare Profiles</button>
+    </header>
+
+    <div class="search-box">
+      <input type="text" id="usernameInput" placeholder="Enter GitHub username">
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="repo-controls">
+      <input type="text" id="repoSearch" placeholder="Search repositories...">
+      <select id="sortRepos">
+        <option value="stars">Sort by Stars</option>
+        <option value="forks">Sort by Forks</option>
+        <option value="updated">Sort by Updated</option>
+      </select>
+      <button id="copyProfile">Copy Profile URL</button>
+    </div>
+    <div id="favoritesSection">
+        <h3>Favorites</h3>
+         <div id="favoritesList"></div>
+    </div>
+
+    <div id="compareContainer"></div>
+    <div id="loader" class="hidden">Loading...</div>
+    <div id="error" class="hidden"></div>
+    <div id="profile"></div>
+    <div id="repos"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
